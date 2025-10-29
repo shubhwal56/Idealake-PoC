@@ -1,4 +1,4 @@
-package org.shubh.dsaByTelusko;
+package org.shubh.dsaByTelusko.sorting;
 
 public class SearchAnArray {
 

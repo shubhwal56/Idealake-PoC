@@ -91,10 +91,23 @@ Selection sort ->
     reducing no. of steps.
     we wont swap each element everytme like bubble sort.
     find min. and max value from an array and put it at start.
+    O(n^2)
 
+Insertion sort ->
+    Insertion sort usually performs better on small or nearly sorted arrays.
 
+Quick sort ->
+O(nlogn)
+Divide and Conquer -> Divide and Conquer algorithm.
+It divides the array into smaller parts, sorts them individually, and then combines the results.
 
-        
+Pick a pivot element.
+Put all smaller elements to the left of the pivot.
+Put all larger elements to the right of the pivot.
+Then recursively sort the left and right parts.
+
+// 5 3 6 1 4 2
+// pi=2(always last value) j=0 i=-1
             
 
 
