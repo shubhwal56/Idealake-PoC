@@ -109,8 +109,36 @@ Then recursively sort the left and right parts.
 // 5 3 6 1 4 2
 // pi=2(always last value) j=0 i=-1
             
+Merge Sort -> uses divide and conquer technique
+Divide → Split the array into two halves.
+Conquer → Sort each half recursively.
+Combine (Merge) → Merge the two sorted halves into one sorted array.
 
+Step-by-Step
 
+Suppose we have this array:
+[6, 3, 9, 5, 2, 8]
+
+Step 1 – Divide
+[6, 3, 9]   [5, 2, 8]
+
+Step 2 – Divide again
+[6] [3, 9]   [5] [2, 8]
+
+Step 3 – Divide until single elements
+[6] [3] [9] [5] [2] [8]
+
+Step 4 – Merge and sort
+[3, 6, 9]   [2, 5, 8]
+
+Step 5 – Final merge
+[2, 3, 5, 6, 8, 9]
+
+✅ Sorted!
+
+=================================================
+Linked List
+=================================================
 
 
 
